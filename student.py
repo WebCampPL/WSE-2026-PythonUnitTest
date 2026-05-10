@@ -15,4 +15,4 @@ class Student:
             return 0.0
     def to_string(self) -> str:
         return (f"{self.first_name} {self.last_name} "
-                f"Rok urodzenia:{self.birth_year} Średnia ocen:{self.get_avg_grade}")
+                f"Rok urodzenia:{self.birth_year} Średnia ocen:{self.get_avg_grade()}")
